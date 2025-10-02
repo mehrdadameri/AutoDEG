@@ -1,2 +1,2 @@
 # AutoDEG
-DEG identification
+This project will be published soon.
